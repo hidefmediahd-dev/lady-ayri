@@ -1,0 +1,6 @@
+{
+  "name": "Lady Ayri",
+  "description": "A luxury natural hair care line and bespoke salon booking experience tailored for African American women, featuring high-end organic formulas and premium self-care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
